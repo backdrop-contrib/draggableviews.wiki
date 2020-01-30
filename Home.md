@@ -1,6 +1,6 @@
 # Welcome to the DraggableViews wiki!
 
-From chat (@olafgrabinski):
+From chat (@olafgrabienski):
 
 ## Draggable Views sorting with a block
 
